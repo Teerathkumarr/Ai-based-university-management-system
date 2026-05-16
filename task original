@@ -1,0 +1,33 @@
+# AI-Powered Smart University Management System
+
+## Phase 1: Planning and Architecture
+- [x] Define system requirements and new features
+- [x] Design database schema and API architecture
+- [x] Set up project repositories (Backend & Frontend)
+
+## Phase 2: Backend Development (Django)
+- [x] Setup Django project and PostgreSQL/SQLite database
+- [x] Implement Custom User Model (Admin, Teacher, Student) and Authentication (JWT)
+- [x] Create Core Modules (Courses, Departments, Enrollments)
+- [x] Implement Attendance and Grading System APIs
+- [x] Develop AI/ML APIs (Scikit-learn model integration for GPA & Dropout Prediction)
+- [x] Implement Advanced Features APIs (Timetable, Fees, Library/Resources)
+
+## Phase 3: Frontend Development (React)
+- [ ] Setup React project with Vite (React + Bootstrap / Tailwind)
+- [ ] Create Authentication and Role-based Routing (Admin, Teacher, Student Dashboards)
+- [ ] Implement Admin Panel UI (User Management, Course Management, System Settings)
+- [ ] Implement Teacher Portal UI (Grading, Attendance, AI Analytics Dashboard)
+- [ ] Implement Student Portal UI (Grades, Timetable, Fee Status, AI Feedback)
+- [ ] Integrate Chart.js/Recharts for Analytics visualization
+
+## Phase 4: AI & Machine Learning Integration
+- [ ] Collect/Generate dummy dataset for student performance
+- [ ] Train Scikit-learn models for GPA prediction and Dropout Risk
+- [ ] Connect Django API with trained ML models and expose endpoints
+- [ ] Create Face Recognition module (optional or placeholder)
+
+## Phase 5: Testing & Deployment
+- [ ] Test API integration and frontend features
+- [ ] Perform UI/UX testing and debugging
+- [ ] Deploy the application locally or on cloud for final project demonstration

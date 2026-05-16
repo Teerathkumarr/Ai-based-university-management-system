@@ -1,0 +1,44 @@
+# Smart University ERP - Quick Start Guide
+
+This guide explains how to run the system and provides the default login credentials.
+
+## 🔑 Login Credentials
+
+| Role | Username | Password |
+|------|----------|----------|
+| **Admin** | `admin` | `Admin@1234` |
+| **Teacher** | `teacher_demo` | (Contact Admin) |
+| **Student** | `student_demo` | (Contact Admin) |
+
+---
+
+## 🚀 How to Run Locally
+
+### 1. Start the Backend (Django)
+1. Open a terminal in `smart_university_erp/backend`.
+2. Ensure dependencies are installed:
+   ```powershell
+   pip install -r requirements.txt
+   ```
+3. Run the development server:
+   ```powershell
+   python manage.py runserver
+   ```
+   *The backend will run at [http://127.0.0.1:8000/](http://127.0.0.1:8000/)*
+
+### 2. Start the Frontend (React/Vite)
+1. Open another terminal in `smart_university_erp/frontend`.
+2. Run the development server:
+   ```powershell
+   npm run dev
+   ```
+   *The frontend will run at [http://localhost:5173/](http://localhost:5173/)*
+
+---
+
+## 🌐 Access the Website
+Once both servers are running, open your browser and go to:
+👉 **[http://localhost:5173/](http://localhost:5173/)**
+
+> [!TIP]
+> I have already started both servers for you in your current session! You can access the link above immediately.

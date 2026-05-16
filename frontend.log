@@ -1,0 +1,1196 @@
+﻿
+> frontend@0.0.0 dev
+> vite
+
+[2m11:37:52 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+
+  [32m[1mVITE[22m v7.3.1[39m  [2mready in [0m[1m3252[22m[2m[0m ms[22m
+
+  [32mΓ₧£[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32mΓ₧£[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  Γ₧£[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+node.exe : [2m11:47:11 
+AM[22m 
+[31m[1m[vite][22m[39m 
+[31m[2m(client)[22m[39m 
+Pre-transform error: 
+Cannot apply unknown 
+utility class 
+`bg-dark-900`. Are you 
+using CSS modules or 
+similar and missing 
+`@reference`? https://tailw
+indcss.com/docs/functions-a
+nd-directives#reference-dir
+ective
+At C:\Program 
+Files\nodejs\npm.ps1:29 
+char:3
++   & $NODE_EXE 
+$NPM_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo         
+     : NotSpecified: ([2  
+  m11:47:11 AM...rence-d   
+ irective:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+  Plugin: [35m@tailwindcss
+/vite:generate:serve[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m
+[2m11:47:15 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: Cannot apply 
+unknown utility class 
+`bg-dark-900`. Are you 
+using CSS modules or 
+similar and missing 
+`@reference`? https://tailw
+indcss.com/docs/functions-a
+nd-directives#reference-dir
+ective[39m
+  Plugin: [35m@tailwindcss
+/vite:generate:serve[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m
+      at 
+onInvalidCandidate (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/node/n
+ode_modules/tailwindcss/dis
+t/chunk-L5IEUH3R.mjs:21:131
+4)
+      at $e (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:16:37066)
+      at file:///D:/practic
+e%20fyp/smart_university_er
+p/frontend/node_modules/@ta
+ilwindcss/node/node_modules
+/tailwindcss/dist/chunk-L5I
+EUH3R.mjs:21:355
+      at Ar (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:3:1733)
+      at I (file:///D:/prac
+tice%20fyp/smart_university
+_erp/frontend/node_modules/
+@tailwindcss/node/node_modu
+les/tailwindcss/dist/chunk-
+L5IEUH3R.mjs:3:1377)
+      at Ce (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:21:172)
+      at Gi (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:38:294)
+      at async ao (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:631)
+      at async vf (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:1406
+)
+      at async uu (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/di
+st/index.mjs:10:3458)
+      at async B.generate (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/@tailwindcss
+/vite/dist/index.mjs:1:5049
+)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/vite/d
+ist/index.mjs:1:2719)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:48:02 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: Cannot apply 
+unknown utility class 
+`bg-dark-900`. Are you 
+using CSS modules or 
+similar and missing 
+`@reference`? https://tailw
+indcss.com/docs/functions-a
+nd-directives#reference-dir
+ective[39m
+  Plugin: [35m@tailwindcss
+/vite:generate:serve[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m
+      at 
+onInvalidCandidate (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/node/n
+ode_modules/tailwindcss/dis
+t/chunk-L5IEUH3R.mjs:21:131
+4)
+      at $e (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:16:37066)
+      at file:///D:/practic
+e%20fyp/smart_university_er
+p/frontend/node_modules/@ta
+ilwindcss/node/node_modules
+/tailwindcss/dist/chunk-L5I
+EUH3R.mjs:21:355
+      at Ar (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:3:1733)
+      at I (file:///D:/prac
+tice%20fyp/smart_university
+_erp/frontend/node_modules/
+@tailwindcss/node/node_modu
+les/tailwindcss/dist/chunk-
+L5IEUH3R.mjs:3:1377)
+      at Ce (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:21:172)
+      at Gi (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:38:294)
+      at async ao (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:631)
+      at async vf (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:1406
+)
+      at async uu (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/di
+st/index.mjs:10:3458)
+      at async B.generate (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/@tailwindcss
+/vite/dist/index.mjs:1:5049
+)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/vite/d
+ist/index.mjs:1:2719)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:49:24 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: Cannot apply 
+unknown utility class 
+`bg-dark-900`. Are you 
+using CSS modules or 
+similar and missing 
+`@reference`? https://tailw
+indcss.com/docs/functions-a
+nd-directives#reference-dir
+ective[39m
+  Plugin: [35m@tailwindcss
+/vite:generate:serve[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m
+      at 
+onInvalidCandidate (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/node/n
+ode_modules/tailwindcss/dis
+t/chunk-L5IEUH3R.mjs:21:131
+4)
+      at $e (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:16:37066)
+      at file:///D:/practic
+e%20fyp/smart_university_er
+p/frontend/node_modules/@ta
+ilwindcss/node/node_modules
+/tailwindcss/dist/chunk-L5I
+EUH3R.mjs:21:355
+      at Ar (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:3:1733)
+      at I (file:///D:/prac
+tice%20fyp/smart_university
+_erp/frontend/node_modules/
+@tailwindcss/node/node_modu
+les/tailwindcss/dist/chunk-
+L5IEUH3R.mjs:3:1377)
+      at Ce (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:21:172)
+      at Gi (file:///D:/pra
+ctice%20fyp/smart_universit
+y_erp/frontend/node_modules
+/@tailwindcss/node/node_mod
+ules/tailwindcss/dist/chunk
+-L5IEUH3R.mjs:38:294)
+      at async ao (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:631)
+      at async vf (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/no
+de_modules/tailwindcss/dist
+/chunk-L5IEUH3R.mjs:38:1406
+)
+      at async uu (file:///
+D:/practice%20fyp/smart_uni
+versity_erp/frontend/node_m
+odules/@tailwindcss/node/di
+st/index.mjs:10:3458)
+      at async B.generate (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/@tailwindcss
+/vite/dist/index.mjs:1:5049
+)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/@tailwindcss/vite/d
+ist/index.mjs:1:2719)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:50:38 AM[22m [36m[1m[vite][22m[39m [32mvite.config.js changed, restarting server...[39m
+[2m11:50:38 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because vite config has changed
+[2m11:50:38 AM[22m [36m[1m[vite][22m[39m server restarted.
+[2m11:50:46 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+[2m11:50:46 AM[22m 
+[31m[1m[vite][22m[39m 
+[31m[2m(client)[22m[39m 
+Pre-transform error: 
+[postcss] D:/practice fyp/s
+mart_university_erp/fronten
+d/src/index.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+[2m11:52:38 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:54:25 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:55:46 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/teacher/TeacherDashboard.jsx[22m
+[2m11:55:47 AM[22m 
+[31m[1m[vite][22m[39m 
+[31m[2m(client)[22m[39m 
+Pre-transform error: 
+[postcss] D:/practice fyp/s
+mart_university_erp/fronten
+d/src/index.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+[2m11:55:47 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:55:51 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/student/StudentDashboard.jsx[22m
+[2m11:55:52 AM[22m 
+[31m[1m[vite][22m[39m 
+[31m[2m(client)[22m[39m 
+Pre-transform error: 
+[postcss] D:/practice fyp/s
+mart_university_erp/fronten
+d/src/index.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+[2m11:55:52 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:55:55 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/auth/LoginPage.jsx[22m
+[2m11:55:55 AM[22m 
+[31m[1m[vite][22m[39m 
+[31m[2m(client)[22m[39m 
+Pre-transform error: 
+[postcss] D:/practice fyp/s
+mart_university_erp/fronten
+d/src/index.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+[2m11:55:56 AM[22m 
+[31m[1m[vite][22m[39m 
+[31mInternal server 
+error: [postcss] 
+D:/practice fyp/smart_unive
+rsity_erp/frontend/src/inde
+x.css:73:5: The 
+`hover:bg-white/8` class 
+does not exist. If 
+`hover:bg-white/8` is a 
+custom class, make sure it 
+is defined within a 
+`@layer` directive.[39m
+  Plugin: 
+[35mvite:css[39m
+  File: [36mD:/practice fy
+p/smart_university_erp/fron
+tend/src/index.css[39m:73:
+4
+[33m  71 |  
+  72 |    .sidebar-link {
+  73 |      @apply flex 
+items-center gap-3 px-4 
+py-3 rounded-xl 
+text-gray-400 
+hover:text-white
+     |      ^
+  74 |             
+hover:bg-white/8 
+transition-all 
+duration-200 font-medium 
+text-sm;
+  75 |    }[39m
+      at Input.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\input.js:
+135:16)
+      at AtRule.error 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\node.js:1
+46:32)
+      at processApply 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\lib\e
+xpandApplyAtRules.js:380:29
+)
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\lib\expandApplyAtRules.j
+s:551:9
+      at D:\practice fyp\sm
+art_university_erp\frontend
+\node_modules\tailwindcss\l
+ib\processTailwindFeatures.
+js:55:50
+      at async plugins 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\tailwindcss\lib\plugi
+n.js:38:17)
+      at async 
+LazyResult.runAsync 
+(D:\practice fyp\smart_univ
+ersity_erp\frontend\node_mo
+dules\postcss\lib\lazy-resu
+lt.js:293:11)
+      at async runPostCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30145:1
+9)
+      at async 
+compilePostCSS (file:///D:/
+practice%20fyp/smart_univer
+sity_erp/frontend/node_modu
+les/vite/dist/node/chunks/c
+onfig.js:30129:6)
+      at async compileCSS (
+file:///D:/practice%20fyp/s
+mart_university_erp/fronten
+d/node_modules/vite/dist/no
+de/chunks/config.js:30059:2
+6)
+      at async TransformPlu
+ginContext.handler (file://
+/D:/practice%20fyp/smart_un
+iversity_erp/frontend/node_
+modules/vite/dist/node/chun
+ks/config.js:29592:54)
+      at async EnvironmentP
+luginContainer.transform (f
+ile:///D:/practice%20fyp/sm
+art_university_erp/frontend
+/node_modules/vite/dist/nod
+e/chunks/config.js:28797:14
+)
+      at async 
+loadAndTransform (file:///D
+:/practice%20fyp/smart_univ
+ersity_erp/frontend/node_mo
+dules/vite/dist/node/chunks
+/config.js:22670:26)
+      at async 
+viteTransformMiddleware (fi
+le:///D:/practice%20fyp/sma
+rt_university_erp/frontend/
+node_modules/vite/dist/node
+/chunks/config.js:24542:20)
+[2m11:56:00 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/Sidebar.jsx[22m
+[2m11:56:05 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/Navbar.jsx, /src/index.css[22m
+[2m11:56:09 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/DataTable.jsx, /src/index.css[22m
+[2m12:43:28 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/teacher/TeacherDashboard.jsx, /src/pages/teacher/GradingManagement.jsx, /src/pages/student/StudentDashboard.jsx, /src/pages/student/MyGrades.jsx, /src/pages/teacher/TeacherAnalytics.jsx, /src/index.css[22m
+[2m12:43:34 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/teacher/TeacherDashboard.jsx, /src/pages/teacher/AttendanceManagement.jsx, /src/pages/student/StudentDashboard.jsx, /src/pages/student/MyAttendance.jsx, /src/pages/teacher/TeacherAnalytics.jsx, /src/index.css[22m
+[2m12:44:32 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/student/MyGrades.jsx, /src/index.css[22m
+[2m12:44:36 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/teacher/AttendanceManagement.jsx, /src/index.css[22m
+[2m12:51:42 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ui/Navbar.jsx, /src/index.css[22m
+[2m12:57:44 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/admin/UserManagement.jsx, /src/index.css[22m
+[2m12:57:47 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/admin/CourseManagement.jsx, /src/index.css[22m
+[2m1:14:21 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/pages/admin/CourseManagement.jsx, /src/index.css[22m
